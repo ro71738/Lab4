@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UMBC IS – Contact</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>UMBC Information Systems</h1>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="undergraduate.html">Undergraduate</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Contact Us</h2>
+
+    <form onsubmit="alert('Demo only'); return false;">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="4" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="panel" style="max-width:420px; margin-top:16px;">
+      <h3>Department Information</h3>
+      <p>1000 Hilltop Circle, Baltimore MD 21250</p>
+      <p>Phone: 410-455-3206 · Hours: Mon–Fri 8:30 AM – 5 PM</p>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 UMBC Information Systems
+  </footer>
+</body>
+</html>

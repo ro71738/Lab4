@@ -1,0 +1,99 @@
+:root {
+  --gold: #ffcc00;
+  --ink: #111;
+  --ink-2: #333;
+  --paper: #fff;
+  --soft: #f7f7f7;
+  --line: #ddd;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.5;
+}
+
+/* Header + nav */
+header {
+  background: #000;
+  color: var(--gold);
+  padding: 14px 0;
+}
+header .container { display: flex; align-items: center; justify-content: space-between; }
+h1 { font-size: 1.25rem; margin: 0; }
+nav a {
+  color: var(--gold);
+  text-decoration: none;
+  margin-left: 14px;
+  padding-bottom: 2px;
+}
+nav a.active { border-bottom: 2px solid var(--gold); }
+
+/* Page layout */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Panels */
+.panel {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* Simple grid that collapses on small screens */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 720px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+/* Lists + links */
+ul { padding-left: 18px; }
+a { color: var(--ink-2); }
+a:hover { text-decoration: underline; }
+
+/* Form */
+form {
+  display: grid;
+  gap: 10px;
+  max-width: 420px;
+}
+input, textarea, button {
+  font: inherit;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+button {
+  background: #222;
+  color: #fff;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.05); }
+
+/* Footer */
+footer {
+  border-top: 3px solid var(--gold);
+  color: #666;
+  text-align: center;
+  padding: 18px 0 28px;
+  margin-top: 24px;
+  font-size: 0.95rem;
+}
